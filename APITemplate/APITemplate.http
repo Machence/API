@@ -1,0 +1,10 @@
+@host = http://localhost:5250
+
+###
+GET {{host}}/REFRESHXXXX
+
+###
+GET {{host}}/weatherXXXX
+
+###
+GET {{host}}/weatherXXXX/1

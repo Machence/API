@@ -1,0 +1,10 @@
+# Build output and editor files
+bin/
+obj/
+.vs/
+*.user
+
+# Stored in secrets.zip
+appsettings.json
+database_login.txt
+exercise.txt
